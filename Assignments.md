@@ -7,10 +7,10 @@
    * Wear clothes you can get dirty...forever.
 
 Post a link to your code:
-   * Create a repo for this class.
+   * Create a repository (folder) for this class.
    * Check it into github.
       * [Install Git CLI](https://git-scm.com/downloads)
-      * Configuring Git: Username(https://help.github.com/articles/setting-your-username-in-git/) | [Email](https://help.github.com/articles/setting-your-commit-email-address-in-git/)
+      * Configuring Git: [Username](https://help.github.com/articles/setting-your-username-in-git/) | [Email](https://help.github.com/articles/setting-your-commit-email-address-in-git/)
       * [Creating a new repo](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
    * Chelsea
    * Yang
