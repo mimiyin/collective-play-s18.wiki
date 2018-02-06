@@ -1,31 +1,22 @@
 # Assignments
 
-## Week 1: Hello World
-   * [Brainstorm Inputs](https://docs.google.com/spreadsheets/d/1b9LKOaFIROEpqssoxWhezXpO-kd9_njg_i2XblIOiFQ/edit#gid=0)
-   * Sign-up to implement 2 inputs.
-   * Bring 5 things to draw with next week.
-   * Wear clothes you can get dirty...forever.
+## Week 1: Hello World | Week 2: Expressive Outputs
 
-Post a link to your code:
-   * Create a repository (folder) for this class.
-   * Check it into github.
-      * [Install Git CLI](https://git-scm.com/downloads)
-      * Configuring Git: [Username](https://help.github.com/articles/setting-your-username-in-git/) | [Email](https://help.github.com/articles/setting-your-commit-email-address-in-git/)
-      * [Creating a new repo](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
-   * Chelsea
-   * Yang
-   * Ellen
-   * Simon
-   * Lin
-   * Nick
-   * Stephanie
-   * Elizabeth
-   * Hadar
-   * Aidan
-   * Nico
-   * James
-   * Kai
-   * Maria
-   * Anthony
-   * Andrew
+Post a link to your code on Glitch.com:
+   * Chelsea: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Yang: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Ellen: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Simon: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Lin: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Nick: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Stephanie: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Elizabeth: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Hadar: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Aidan: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Nico: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * James: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Kai: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Maria: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Anthony: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Andrew: [Week 1A]() | [Week 1B]() | [Week 2]()
 
