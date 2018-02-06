@@ -8,7 +8,7 @@ Post a link to your code on Glitch.com:
    * Ellen: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Simon: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Lin: [Week 1A]() | [Week 1B]() | [Week 2]()
-   * Nick: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Nick: [Week 1A](https://whereyouat.glitch.me) | [Week 1B](http://evennumbers.glitch.me) | [Week 2]()
    * Stephanie: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Elizabeth: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Hadar: [Week 1A]() | [Week 1B]() | [Week 2]()
