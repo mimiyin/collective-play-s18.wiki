@@ -3,7 +3,7 @@
 ## Week 1: Hello World | Week 2: Expressive Outputs
 
 Post a link to your code on Glitch.com:
-   * Chelsea: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Chelsea: [Week 1A](https://shiffman-piano.glitch.me/) | [Week 1B](https://take-a-nap.glitch.me/) | [Week 2](https://luxuriant-muscle.glitch.me/)
    * Yang: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Ellen: [Week 1A](https://glitch.com/edit/#!/input-canvaswidth-canvasheight?path=README.md:1:0) | [Week 1B](https://glitch.com/edit/#!/input-mouseclicked?path=README.md:1:0) | [Week 2](https://glitch.com/edit/#!/output-expressive?path=README.md:1:0)
    * Simon: [Week 1A]() | [Week 1B]() | [Week 2]()
