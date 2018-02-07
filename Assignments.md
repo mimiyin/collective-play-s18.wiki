@@ -8,7 +8,7 @@ Post a link to your code on Glitch.com:
    * Ellen: [Week 1A](https://glitch.com/edit/#!/input-canvaswidth-canvasheight?path=README.md:1:0) | [Week 1B](https://glitch.com/edit/#!/input-mouseclicked?path=README.md:1:0) | [Week 2](https://glitch.com/edit/#!/output-expressive?path=README.md:1:0)
    * Simon: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Lin: [Week 1A]() | [Week 1B]() | [Week 2]()
-   * Nick: [Week 1A](https://whereyouat.glitch.me) | [Week 1B](http://evennumbers.glitch.me) | [Week 2]()
+   * Nick: [Week 1A](https://whereyouat.glitch.me) | [Week 1B](http://evennumbers.glitch.me) | [Week 2](https://whereyouat-remix.glitch.me)
    * Stephanie: [Week 1A](https://whattimeitis.glitch.me) | [Week 1B](https://loadinggg.glitch.me) | [Week 2]()
    * Elizabeth: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Hadar: [Week 1A]() | [Week 1B]() | [Week 2]()
