@@ -16,6 +16,6 @@ Post a link to your code on Glitch.com:
    * Nico: [Week 1A]() | [Week 1B]() | [Week 2]()
    * James: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Kai: [Week 1A]() | [Week 1B]() | [Week 2]()
-   * Maria: [Week 1A](https://mic-basic-sockets-prjt.glitch.me/) | [Week 1B](https://email-input-basic-sockets.glitch.me/) | [Week 2]()
+   * Maria: [Week 1A](https://mic-basic-sockets-prjt.glitch.me/) | [Week 1B](https://email-input-basic-sockets.glitch.me/) | [Week 2](https://glitch.com/edit/#!/mic-namespaces-prjt?path=README.md:6:57)
    * Anthony: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Andrew: [Week 1A]() | [Week 1B]() | [Week 2]()
