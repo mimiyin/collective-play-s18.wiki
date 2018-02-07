@@ -17,5 +17,5 @@ Post a link to your code on Glitch.com:
    * James: [Week 1A](https://glitch.com/edit/#!/hw1a-vowelcheck) | [Week 1B](https://glitch.com/edit/#!/hw1b-colortracking) | [Week 2](https://glitch.com/edit/#!/hw2-vowelcheckgame)
    * Kai: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Maria: [Week 1A](https://mic-basic-sockets-prjt.glitch.me/) | [Week 1B](https://email-input-basic-sockets.glitch.me/) | [Week 2](https://glitch.com/edit/#!/mic-namespaces-prjt?path=README.md:6:57)
-   * Anthony: [Week 1A]() | [Week 1B](https://cedar-asparagus.glitch.me/) | [Week 2]()
+   * Anthony: [Week 1A](https://fresh-budget.glitch.me/) | [Week 1B](https://cedar-asparagus.glitch.me/) | [Week 2]()
    * Andrew: [Week 1A]() | [Week 1B]() | [Week 2]()
