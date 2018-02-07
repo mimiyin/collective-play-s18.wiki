@@ -4,7 +4,7 @@
 
 Post a link to your CODE on Glitch.com - Link to the edit page so we can see the code.
    * Chelsea: [Shiffman Piano](https://glitch.com/edit/#!/shiffman-piano) | [Take a Nap](https://glitch.com/edit/#!/take-a-nap) | [Week 2](https://luxuriant-muscle.glitch.me/)
-   * Yang: [Week 1](http://hellidea.com:8000/) | [Week 2 Output](http://hellidea.com:8300/output/) | [Week 2 Intput](http://hellidea.com:8300/input/)
+   * Yang: [Week 1](http://hellidea.com:8000/) | [Week 2 Output](http://hellidea.com:8300/output/) | [Week 2 Intput(please use your phone)](http://hellidea.com:8300/input/) [Week 2 Source Code](https://github.com/EonYang/Collective_Play/tree/master/02_week_02)
    * Ellen: [Width and Height](https://glitch.com/edit/#!/input-canvaswidth-canvasheight?path=README.md:1:0) | [MouseClicked](https://glitch.com/edit/#!/input-mouseclicked?path=README.md:1:0) | [Expressive](https://glitch.com/edit/#!/output-expressive?path=README.md:1:0)
    * Simon: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Lin: [Week 1A]() | [Week 1B]() | [Week 2]()
