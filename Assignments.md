@@ -12,7 +12,7 @@ Post a link to your CODE on Glitch.com - Link to the edit page so we can see the
    * Stephanie: [What Time It Is](https://glitch.com/edit/#!/whattimeitis) | [Loadinggg](https://glitch.com/edit/#!/loadinggg) | [Purp-ertrator](https://glitch.com/edit/#!/purp-ertrator) | [Purp-ertrator - Expressive](https://glitch.com/edit/#!/purp-ertrator)
    * Elizabeth: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Hadar: [Week 1A]() | [Week 1B]() | [Week 2]()
-   * Aidan: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Aidan: [Week 1A](https://glitch.com/edit/#!/window-friends) | [Week 1B](https://glitch.com/edit/#!/feed-me) | [Week 2](https://glitch.com/edit/#!/kissy2)
    * Nico: [Week 1A]() | [Week 1B]() | [Week 2]()
    * James: [Vowel Check](https://glitch.com/edit/#!/hw1a-vowelcheck) | [Color Tracking](https://glitch.com/edit/#!/hw1b-colortracking) | [Vowel Check Game](https://glitch.com/edit/#!/hw2-vowelcheckgame)
    * Kai: [Week 1A]() | [Week 1B]() | [Week 2]()
