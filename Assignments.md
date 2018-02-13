@@ -1,5 +1,11 @@
 # Assignments
 
+## Week 3: Meaningful Outputs
+  * Ellen, Yang, Maria, Aidan:
+  * Chelsea, Kai, Anthony, Nico:
+  * Lin, James, Hadar, Andrew:
+  * Stephanie, Nick, Simon, Elizabeth: 
+
 ## Week 1: Hello World | Week 2: Expressive Outputs
 
 Post a link to your CODE on Glitch.com - Link to the edit page so we can see the code.
