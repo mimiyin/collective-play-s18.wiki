@@ -23,5 +23,5 @@ Post a link to your CODE on Glitch.com - Link to the edit page so we can see the
    * James: [Vowel Check](https://glitch.com/edit/#!/hw1a-vowelcheck) | [Color Tracking](https://glitch.com/edit/#!/hw1b-colortracking) | [Vowel Check Game](https://glitch.com/edit/#!/hw2-vowelcheckgame)
    * Kai: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Maria: [Mic](https://glitch.com/edit/#!/mic-basic-sockets-prjt) | [Email](https://glitch.com/edit/#!/email-input-basic-sockets) | [Expressive Mic](https://glitch.com/edit/#!/mic-namespaces-prjt?path=README.md:6:57)
-   * Anthony: [Fresh Budget](https://glitch.com/edit/#!/fresh-budget) | [Cedar Asparagus](https://glitch.com/edit/#!/cedar-asparagus) | [Week 2]()
+   * Anthony: [Fresh Budget](https://glitch.com/edit/#!/fresh-budget) | [Cedar Asparagus](https://glitch.com/edit/#!/cedar-asparagus) | [Week 2]() | [Sleepy Expressions](https://vine-christmas.glitch.me/)
    * Andrew: [Week 1A]() | [Week 1B]() | [Week 2]()
