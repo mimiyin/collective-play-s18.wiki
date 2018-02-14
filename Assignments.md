@@ -3,7 +3,7 @@
 ## Week 3: Meaningful Outputs
   * Ellen, Yang, Maria, Aidan: [whistle-the-dots](https://glitch.com/edit/#!/whistle-the-dots?path=README.md:1:0)
   * Chelsea, Kai, Anthony, Nico:
-  * Lin, James, Hadar, Andrew:
+  * Lin, James, Hadar, Andrew: [mouse](https://glitch.com/edit/#!/phonemouse)
   * Stephanie, Nick, Simon, Elizabeth: 
 
 ## Week 1: Hello World | Week 2: Expressive Outputs
