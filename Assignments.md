@@ -16,7 +16,7 @@ Post a link to your CODE on Glitch.com - Link to the edit page so we can see the
    * Lin: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Nick: [Where You At](https://glitch.com/edit/#!/whereyouat) | [Even Numbers](https://glitch.com/edit/#!/evennumbers?path=public/index.html:1:0) | [Week 2](https://glitch.com/edit/#!/whereyouat-remix?path=public/style.css:1:0)
    * Stephanie: [What Time It Is](https://glitch.com/edit/#!/whattimeitis) | [Loadinggg](https://glitch.com/edit/#!/loadinggg) | [Purp-ertrator](https://glitch.com/edit/#!/purp-ertrator) | [Purp-ertrator - Expressive](https://glitch.com/edit/#!/purp-ertrator)
-   * Elizabeth: [Week 1A]() | [Week 1B]() | [Week 2]()
+   * Elizabeth: [Week 1 and Week 2] (glitch.com/edit/#!/earthy-ocelot) | [Week 2]()
    * Hadar: [Week 1A]() | [Week 1B]() | [Week 2]()
    * Aidan: [Week 1A](https://glitch.com/edit/#!/window-friends) | [Week 1B](https://glitch.com/edit/#!/feed-me) | [Week 2](https://glitch.com/edit/#!/kissy2)
    * Nico: [Week 1A]() | [Week 1B]() | [Week 2]()
