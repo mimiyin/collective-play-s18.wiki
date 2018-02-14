@@ -2,7 +2,7 @@
 
 ## Week 3: Meaningful Outputs
   * Ellen, Yang, Maria, Aidan: [whistle-the-dots](https://glitch.com/edit/#!/whistle-the-dots?path=README.md:1:0)
-  * Chelsea, Kai, Anthony, Nico:
+  * Chelsea, Kai, Anthony, Nico: [Sleepy Expressions](https://glitch.com/edit/#!/vine-christmas)
   * Lin, James, Hadar, Andrew: [mouse](https://glitch.com/edit/#!/phonemouse)
   * Stephanie, Nick, Simon, Elizabeth: Play yourself: [/input](http://dance-party.glitch.me/input/) and [/output](http://dance-party.glitch.me/output/).  Code on [Glitch](https://glitch.com/edit/#!/dance-party) and blog post [here](http://www.itpblogelizabethferguson.com/2018/02/13/collective-play-dance-off/)
 
