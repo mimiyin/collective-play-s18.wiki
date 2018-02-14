@@ -4,7 +4,7 @@
   * Ellen, Yang, Maria, Aidan: [whistle-the-dots](https://glitch.com/edit/#!/whistle-the-dots?path=README.md:1:0)
   * Chelsea, Kai, Anthony, Nico:
   * Lin, James, Hadar, Andrew: [mouse](https://glitch.com/edit/#!/phonemouse)
-  * Stephanie, Nick, Simon, Elizabeth: 
+  * Stephanie, Nick, Simon, Elizabeth: [dance off!](https://glitch.com/edit/#!/dance-party) [blog post](http://www.itpblogelizabethferguson.com/2018/02/13/collective-play-dance-off/)
 
 ## Week 1: Hello World | Week 2: Expressive Outputs
 
