@@ -4,10 +4,7 @@
   * Ellen, Yang, Maria, Aidan: [whistle-the-dots](https://glitch.com/edit/#!/whistle-the-dots?path=README.md:1:0)
   * Chelsea, Kai, Anthony, Nico:
   * Lin, James, Hadar, Andrew: [mouse](https://glitch.com/edit/#!/phonemouse)
-  * Stephanie, Nick, Simon, Elizabeth: [play yourself] [/input](http://dance-party.glitch.me/input/ 
-) [/output](http://dance-party.glitch.me/output/ 
-
-) [dance off code](https://glitch.com/edit/#!/dance-party) [and blog post](http://www.itpblogelizabethferguson.com/2018/02/13/collective-play-dance-off/)
+  * Stephanie, Nick, Simon, Elizabeth: Play yourself: [/input](http://dance-party.glitch.me/input/) [/output](http://dance-party.glitch.me/output/) [Code on Glitch](https://glitch.com/edit/#!/dance-party) [and blog post](http://www.itpblogelizabethferguson.com/2018/02/13/collective-play-dance-off/)
 
 ## Week 1: Hello World | Week 2: Expressive Outputs
 
