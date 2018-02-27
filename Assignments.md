@@ -1,4 +1,14 @@
 # Assignments
+## Week 5: Pairs
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Name 1, Name 2 + Title + Link to code on glitch.com
+
 ## Week 4: Post-Mortem of Adding Semantics
    * [Worksheet](https://docs.google.com/spreadsheets/d/1b_OyJnZx2k3Av_7GnWv2OKqqDUg_p_0GZZV-BM3Zxx0/edit?usp=sharing)
 
