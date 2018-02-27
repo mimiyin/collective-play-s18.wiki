@@ -1,6 +1,8 @@
 # Assignments
+## Week 4: Post-Mortem of Adding Semantics
+   * [Worksheet](https://docs.google.com/spreadsheets/d/1b_OyJnZx2k3Av_7GnWv2OKqqDUg_p_0GZZV-BM3Zxx0/edit?usp=sharing)
 
-## Week 3: Meaningful Outputs
+## Week 3: Adding Semantics
   * Ellen, Yang, Maria, Aidan: [whistle-the-dots](https://glitch.com/edit/#!/whistle-the-dots?path=README.md:1:0)
   * Chelsea, Kai, Anthony, Nico: [Sleepy Expressions](https://glitch.com/edit/#!/vine-christmas)
   * Lin, James, Hadar, Andrew: [mouse](https://glitch.com/edit/#!/phonemouse)
