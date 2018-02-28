@@ -3,7 +3,7 @@
    * Maria & Ellen: [painting-app-mobile](https://glitch.com/edit/#!/painting-app-mobile?path=README.md:12:109)
    * Kai & James: [duo-calligraphy](https://glitch.com/edit/#!/duo-calligraphy)
    * Nick & Stephanie: [pong clone](https://glitch.com/edit/#!/ponggame)
-   * Nicolas & Chelsea + [Snake Game](https://glitch.com/edit/#!/2playersnakegame?path=README.md:1:0)
+   * Nicolas & Chelsea: [Snake Game](https://glitch.com/edit/#!/2playersnakegame?path=README.md:1:0)
    * Aidan Nelson, Andrew Lee, [synctap](https://synctap.glitch.me), [code](https://glitch.com/edit/#!/join/a06807cd-9939-4316-a5ee-cc9cf4a325ce)
    * Simon & Anthony, [chopsticks](https://glitch.com/edit/#!/harvest-sidecar)
    * Yang & Lin, [Bully](http://bully.glitch.me/)
