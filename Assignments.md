@@ -3,7 +3,7 @@
    * Maria & Ellen: [painting-app-mobile](https://glitch.com/edit/#!/painting-app-mobile?path=README.md:12:109)
    * Kai & Jame: [duo-caligraphy](https://glitch.com/edit/#!/duo-caligraphy)
    * Nick & Stephanie: [pong clone](https://glitch.com/edit/#!/ponggame)
-   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Nicolas & Chelsea + [Snake Game](https://glitch.com/edit/#!/2playersnakegame?path=README.md:1:0)
    * Name 1, Name 2 + Title + Link to code on glitch.com
    * Name 1, Name 2 + Title + Link to code on glitch.com
    * Name 1, Name 2 + Title + Link to code on glitch.com
