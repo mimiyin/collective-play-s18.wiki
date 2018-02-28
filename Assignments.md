@@ -2,7 +2,7 @@
 ## Week 5: Pairs
    * Maria & Ellen: [painting-app-mobile](https://glitch.com/edit/#!/painting-app-mobile?path=README.md:12:109)
    * Kai & Jame: [duo-caligraphy](https://glitch.com/edit/#!/duo-caligraphy)
-   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Nick & Stephanie: [pong clone](https://glitch.com/edit/#!/ponggame)
    * Name 1, Name 2 + Title + Link to code on glitch.com
    * Name 1, Name 2 + Title + Link to code on glitch.com
    * Name 1, Name 2 + Title + Link to code on glitch.com
