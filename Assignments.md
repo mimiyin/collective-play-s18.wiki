@@ -7,7 +7,7 @@
    * Aidan Nelson, Andrew Lee, [synctap](https://synctap.glitch.me), [code](https://glitch.com/edit/#!/join/a06807cd-9939-4316-a5ee-cc9cf4a325ce)
    * Simon & Anthony, [chopsticks](https://glitch.com/edit/#!/harvest-sidecar)
    * Yang & Lin, [Bully](http://bully.glitch.me/)
-   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Hadar & Elizabeth + [Collective Pictionary](glitch.com/edit/#!/collectivepictionary)
 
 ## Week 4: Post-Mortem of Adding Semantics
    * [Worksheet](https://docs.google.com/spreadsheets/d/1b_OyJnZx2k3Av_7GnWv2OKqqDUg_p_0GZZV-BM3Zxx0/edit?usp=sharing)
