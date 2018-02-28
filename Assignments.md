@@ -5,7 +5,7 @@
    * Nick & Stephanie: [pong clone](https://glitch.com/edit/#!/ponggame)
    * Nicolas & Chelsea + [Snake Game](https://glitch.com/edit/#!/2playersnakegame?path=README.md:1:0)
    * Aidan Nelson, Andrew Lee, [synctap](https://synctap.glitch.me), [code](https://glitch.com/edit/#!/join/a06807cd-9939-4316-a5ee-cc9cf4a325ce)
-   * Name 1, Name 2 + Title + Link to code on glitch.com
+   * Simon & Anthony, [chopsticks](https://glitch.com/edit/#!/harvest-sidecar)
    * Name 1, Name 2 + Title + Link to code on glitch.com
    * Name 1, Name 2 + Title + Link to code on glitch.com
 
