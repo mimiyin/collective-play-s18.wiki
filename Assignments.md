@@ -1,4 +1,10 @@
 # Assignments
+## Week 6: Taking Turns or Queueing
+   * Names: Link to code on glitch
+   * Names: Link to code on glitch
+   * Names: Link to code on glitch
+   * Names: Link to code on glitch
+
 ## Week 5: Pairs
    * Maria & Ellen: [painting-app-mobile](https://glitch.com/edit/#!/painting-app-mobile?path=README.md:12:109)
    * Kai & James: [duo-calligraphy](https://glitch.com/edit/#!/duo-calligraphy)
