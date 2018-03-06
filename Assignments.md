@@ -2,7 +2,7 @@
 ## Week 6: Taking Turns or Queueing
    * `[Yang, Lin, Adian, Andrew]`: [demo](https://arrr-place.glitch.me), [code](https://glitch.com/edit/#!/arrr-place)
    * James, Kai, Maria, Ellen: [creature-consequences](https://glitch.com/edit/#!/creature-consequences)
-   * Nico, Simon, Stevie, Chelsea: [game](https://wipeyourkeyboard.glitch.me/)[code](https://glitch.com/edit/#!/wipeyourkeyboard?path=public/index.html:1:0)
+   * Nico, Simon, Stevie, Chelsea: [game](https://wipeyourkeyboard.glitch.me/), [code](https://glitch.com/edit/#!/wipeyourkeyboard?path=public/index.html:1:0)
    * Names: Link to code on glitch
 
 ## Week 5: Pairs
