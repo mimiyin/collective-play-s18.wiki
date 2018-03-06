@@ -1,6 +1,6 @@
 # Assignments
 ## Week 6: Taking Turns or Queueing
-   * Names: Link to code on glitch
+   * `[Yang, Lin, Adian, Andrew]`: [demo](https://arrr-place.glitch.me),[code](https://glitch.com/edit/#!/arrr-place)
    * Names: Link to code on glitch
    * Names: Link to code on glitch
    * Names: Link to code on glitch
