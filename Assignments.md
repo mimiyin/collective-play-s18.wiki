@@ -6,6 +6,14 @@
    * Names: Link to code on glitch
 
 ## Week 5: Pairs
+### Questions
+   * What's the point?
+   * How in tune do you have to be with each other?
+   * How open-ended is the 'task'? Do you decide or discover?
+   * What are the dynamics of your partner relationship?
+      * Oppositional? Complementary? Mind-reading? Obliviousness? Other?
+   * Does your relationship evolve? How?
+### Links
    * Maria & Ellen: [painting-app-mobile](https://glitch.com/edit/#!/painting-app-mobile?path=README.md:12:109)
    * Kai & James: [duo-calligraphy](https://glitch.com/edit/#!/duo-calligraphy)
    * Nick & Stephanie: [pong clone](https://glitch.com/edit/#!/ponggame)
