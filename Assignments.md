@@ -3,7 +3,7 @@
    * `[Yang, Lin, Adian, Andrew]`: [demo](https://arrr-place.glitch.me), [code](https://glitch.com/edit/#!/arrr-place)
    * James, Kai, Maria, Ellen: [creature-consequences](https://glitch.com/edit/#!/creature-consequences)
    * Nico, Simon, Stevie, Chelsea: [game](https://wipeyourkeyboard.glitch.me/), [code](https://glitch.com/edit/#!/wipeyourkeyboard?path=public/index.html:1:0)
-   * Elizabeth, Hadar, Nick, Anthony: [BURGER FLIPPER](https://glitch.com/edit/#!/titanium-texture?path=README.md:1:0)
+   * Elizabeth, Hadar, Nick, Anthony: [BURGER FLIPPER](https://glitch.com/edit/#!/titanium-texture?path=README.md:1:0), [input](https://titanium-texture.glitch.me/input), [output](https://titanium-texture.glitch.me/output)
    * Names: Link to code on glitch
 
 ## Week 5: Pairs
