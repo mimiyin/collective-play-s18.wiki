@@ -8,5 +8,5 @@
 1. What are the reasons people want to be visible? (Please identify at least 1 example for each reason.)
 1. Which list is more complicated? 
 1. Which list is more interesting to you?
-1. Which scenarios stand out to you?
+1. Anything reach out and stab you in the heart?
 1. Are you invisible or visible on this list?
