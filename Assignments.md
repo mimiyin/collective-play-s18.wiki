@@ -5,7 +5,7 @@
    * Yang, Chelsea
    * James, Kai, Nicolas
    * Ellen, Maria, Lin
-   * Andrew
+   * Andrew: [round01](https://www.vndrewlee.com/posts/itp/02_semester/collective_play/01_lofi/), round02
    * Stevie
    * Nick
    * Anthony
