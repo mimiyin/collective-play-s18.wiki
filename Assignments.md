@@ -1,7 +1,7 @@
 # Assignments
 ## Week 9: Human Interactions Presentations
    * Elizabeth, Hadar
-   * Aidan, Simon
+   * Aidan, Simon [Rejection](https://docs.google.com/presentation/d/1k6QLM_Y_IEi_pu6fFmC0U_QhOIRGGzbSbHxX89bSRng/edit?usp=sharing)
    * Yang, Chelsea
    * James, Kai, Nicolas [Democratic Drive](https://docs.google.com/presentation/d/17NVHE0S0w8FFe8lx39_l8yzvqECz0MoysiSN3YfvElQ/edit?usp=sharing)
    * Ellen, Maria, Lin: [Human-Only Interactions Presentation](https://docs.google.com/presentation/d/1Xk3bdhvBd8DAC4CzA28SMv5qRh2jlwy9DPBikO_tnr8/edit?usp=sharing)
