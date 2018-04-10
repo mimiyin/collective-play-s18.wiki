@@ -4,8 +4,7 @@
    * Aidan, Simon
    * Yang, Chelsea
    * James, Kai, Nicolas
-   * Ellen, Maria, Lin: [Human-Only Interactions Presentation]
-(https://docs.google.com/presentation/d/1Xk3bdhvBd8DAC4CzA28SMv5qRh2jlwy9DPBikO_tnr8/edit?usp=sharing)
+   * Ellen, Maria, Lin: [Human-Only Interactions Presentation](https://docs.google.com/presentation/d/1Xk3bdhvBd8DAC4CzA28SMv5qRh2jlwy9DPBikO_tnr8/edit?usp=sharing)
    * Andrew: [round01](https://www.vndrewlee.com/posts/itp/02_semester/collective_play/01_lofi/), round02
    * Stevie
    * Nick
