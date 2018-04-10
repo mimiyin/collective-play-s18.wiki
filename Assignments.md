@@ -1,4 +1,15 @@
 # Assignments
+## Week 9: Human Interactions Presentations
+   * Elizabeth, Hadar
+   * Aidan, Simon
+   * Yang, Chelsea
+   * James, Kai, Nicolas
+   * Ellen, Maria, Lin
+   * Andrew
+   * Stevie
+   * Nick
+   * Anthony
+
 ## Week 6: Taking Turns or Queueing
    * `[Yang, Lin, Aidan, Andrew]`: [demo](https://arrr-place.glitch.me), [code](https://glitch.com/edit/#!/arrr-place)
    * James, Kai, Maria, Ellen: [creature-consequences](https://glitch.com/edit/#!/creature-consequences)
