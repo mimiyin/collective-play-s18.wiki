@@ -2,7 +2,7 @@
 ## Week 9: Human Interactions Presentations
    * Elizabeth, Hadar [241](https://docs.google.com/presentation/d/1LZVP3O-iUTyui61npghdihZd2m-HTalhYpWtwx7O_48/edit?usp=sharing)
    * Aidan, Simon [Rejection](https://docs.google.com/presentation/d/1k6QLM_Y_IEi_pu6fFmC0U_QhOIRGGzbSbHxX89bSRng/edit?usp=sharing)
-   * Yang, Chelsea
+   * Yang, Chelsea [Cheating](https://docs.google.com/presentation/d/1DUSfEo0vXnZfpSM0bBeSOCVIg8JKmPeoxTh1Kl6wdqo/edit?usp=sharing)
    * James, Kai, Nicolas [Democratic Drive](https://docs.google.com/presentation/d/17NVHE0S0w8FFe8lx39_l8yzvqECz0MoysiSN3YfvElQ/edit?usp=sharing)
    * Ellen, Maria, Lin: [Human-Only Interactions Presentation](https://docs.google.com/presentation/d/1Xk3bdhvBd8DAC4CzA28SMv5qRh2jlwy9DPBikO_tnr8/edit?usp=sharing)
    * Andrew: [round01](https://www.vndrewlee.com/posts/itp/02_semester/collective_play/01_lofi/), round02
