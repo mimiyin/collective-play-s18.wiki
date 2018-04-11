@@ -6,7 +6,7 @@
    * James, Kai, Nicolas [Democratic Drive](https://docs.google.com/presentation/d/17NVHE0S0w8FFe8lx39_l8yzvqECz0MoysiSN3YfvElQ/edit?usp=sharing)
    * Ellen, Maria, Lin: [Human-Only Interactions Presentation](https://docs.google.com/presentation/d/1Xk3bdhvBd8DAC4CzA28SMv5qRh2jlwy9DPBikO_tnr8/edit?usp=sharing)
    * Andrew: [round01](https://www.vndrewlee.com/posts/itp/02_semester/collective_play/01_lofi/), round02
-   * Stevie
+   * Stevie [Live Facebook, Round 1](https://wp.nyu.edu/skyfullof_sp/human-interactions/)
    * Nick, Anthony [Greetings](https://docs.google.com/presentation/d/11HveWLXetx3nr4Tvuh6k9iafrblRY4pNSPTjDjzTYOs/)
 
 ## Week 6: Taking Turns or Queueing
