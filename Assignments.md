@@ -7,7 +7,7 @@
    * Ellen, Maria, Lin: [Human-Only Interactions Presentation](https://docs.google.com/presentation/d/1Xk3bdhvBd8DAC4CzA28SMv5qRh2jlwy9DPBikO_tnr8/edit?usp=sharing)
    * Andrew: [round01](https://www.vndrewlee.com/posts/itp/02_semester/collective_play/01_lofi/), round02
    * Stevie
-   * Nick, Anthony []()
+   * Nick, Anthony [Greetings](https://docs.google.com/presentation/d/11HveWLXetx3nr4Tvuh6k9iafrblRY4pNSPTjDjzTYOs/)
 
 ## Week 6: Taking Turns or Queueing
    * `[Yang, Lin, Aidan, Andrew]`: [demo](https://arrr-place.glitch.me), [code](https://glitch.com/edit/#!/arrr-place)
