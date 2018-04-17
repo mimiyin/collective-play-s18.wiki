@@ -1,4 +1,13 @@
 # Assignments
+## Week 10: Play-test
+   * Elizabeth, Hadar [241]()
+   * Aidan, Simon [Rejection]()
+   * Yang, Chelsea [Cheating]()
+   * James, Kai, Nicolas [Democratic Drive]()
+   * Ellen, Maria, Lin: [Human-Only Interactions Presentation]()
+   * Andrew: [round01]()
+   * Nick, Anthony [Greetings]()
+
 ## Week 9: Human Interactions Presentations
    * Elizabeth, Hadar [241](https://docs.google.com/presentation/d/1LZVP3O-iUTyui61npghdihZd2m-HTalhYpWtwx7O_48/edit?usp=sharing)
    * Aidan, Simon [Rejection](https://docs.google.com/presentation/d/1k6QLM_Y_IEi_pu6fFmC0U_QhOIRGGzbSbHxX89bSRng/edit?usp=sharing)
