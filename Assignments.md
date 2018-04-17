@@ -2,7 +2,7 @@
 ## Week 10: Play-test
    * Elizabeth, Hadar [241]()
    * Aidan, Simon [Rejection]()
-   * Yang, Chelsea [Cheating]()
+   * Yang, Chelsea [Cheating](https://hellidea.com:9999/)
    * James, Kai, Nicolas [Democratic Drive]()
    * Ellen, Maria, Lin: [Human-Only Interactions Presentation]()
    * Andrew: [round01]()
