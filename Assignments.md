@@ -5,7 +5,7 @@
    * Yang, Chelsea [Cheating](https://hellidea.com:9999/)
    * James, Kai, Nicolas [Democratic Drive]()
    * Ellen, Maria, Lin: [Human-Only Interactions Presentation]()
-   * Andrew: [round01]()
+   * Andrew: [stubs](https://stubs.glitch.me)
    * Nick, Anthony [Greetings]()
 
 ## Week 9: Human Interactions Presentations
