@@ -4,7 +4,7 @@
    * Aidan, Simon [Rejection]()
    * Yang, Chelsea [Cheating](https://hellidea.com:9999/)
    * James, Kai, Nicolas [Democratic Drive]()
-   * Ellen, Maria, Lin: [Human-Only Interactions Presentation]()
+   * Ellen, Maria, Lin: [Word Sneak](https://glitch.com/edit/#!/word-sneak)
    * Andrew: [stubs](https://stubs.glitch.me)
    * Nick, Anthony [Greetings]()
 
