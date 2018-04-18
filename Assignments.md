@@ -3,7 +3,7 @@
    * Elizabeth, Hadar [241](https://alpha.editor.p5js.org/fergfluff/sketches/H1lVAB42M)
    * Aidan, Simon [Rejection]()
    * Yang, Chelsea [Cheating](https://hellidea.com:9999/)
-   * James, Kai, Nicolas [Democratic Drive]()
+   * James, Kai, Nicolas [Democratic Drive](https://glitch.com/edit/#!/democratic-drive)
    * Ellen, Maria, Lin: [Word Sneak](https://glitch.com/edit/#!/word-sneak)
    * Andrew: [stubs](https://stubs.glitch.me)
    * Nick, Anthony [Greetings Github (Not Hosted)](https://github.com/epylinkn/greetings-booth)
