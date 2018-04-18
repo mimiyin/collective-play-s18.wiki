@@ -6,7 +6,7 @@
    * James, Kai, Nicolas [Democratic Drive]()
    * Ellen, Maria, Lin: [Word Sneak](https://glitch.com/edit/#!/word-sneak)
    * Andrew: [stubs](https://stubs.glitch.me)
-   * Nick, Anthony [Greetings]()
+   * Nick, Anthony [Greetings](https://github.com/epylinkn/greetings-booth)
 
 ## Week 9: Human Interactions Presentations
    * Elizabeth, Hadar [241](https://docs.google.com/presentation/d/1LZVP3O-iUTyui61npghdihZd2m-HTalhYpWtwx7O_48/edit?usp=sharing)
