@@ -4,7 +4,7 @@
    * Aidan, Simon [Rejection INPUT](reject.glitch.me/input) // [CODE](https://glitch.com/edit/#!/reject)
    * Yang, Chelsea, The game: [Cheating](https://hellidea.com:9999/) - How to play: [tiny.cc/cheatingHelp](http://tiny.cc/cheatingHelp);
    * James, Kai, Nicolas [Democratic Drive](https://glitch.com/edit/#!/democratic-drive)
-   * Ellen, Maria, Lin: [Word Sneak](https://glitch.com/edit/#!/word-sneak)
+   * Ellen, Maria, Lin: [Word Ninja](https://word-ninja.glitch.me/)
    * Stephanie: [Live Facebook]()
    * Andrew: [stubs](https://stubs.glitch.me)
    * Nick, Anthony [Greetings Github (Not Hosted)](https://github.com/epylinkn/greetings-booth)
