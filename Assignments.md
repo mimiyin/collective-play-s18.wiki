@@ -1,6 +1,6 @@
 # Assignments
 ## Week 12: FINAL PRESENTATIONS
-   * Elizabeth, Hadar [241](https://alpha.editor.p5js.org/fergfluff/sketches/H1lVAB42M)
+   * Elizabeth, Hadar [241](https://github.com/Hbentzur/E_H_Fin/tree/fe6560dbd44d79d32ab12a9dd2b93a058f1640e8/Letitgo_4_24)
    * Aidan, Simon [Rejection INPUT](reject.glitch.me/input) // [CODE](https://glitch.com/edit/#!/reject)
    * Yang, Chelsea, The game: [Cheating](https://hellidea.com:9999/) - How to play: [tiny.cc/cheatingHelp](http://tiny.cc/cheatingHelp);
    * James, Kai, Nicolas [Democratic Drive](https://glitch.com/edit/#!/democratic-drive)
