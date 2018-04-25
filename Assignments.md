@@ -1,7 +1,7 @@
 # Assignments
 ## Week 12: FINAL PRESENTATIONS
    * Elizabeth, Hadar [241](https://github.com/Hbentzur/E_H_Fin/tree/fe6560dbd44d79d32ab12a9dd2b93a058f1640e8/Letitgo_4_24)
-   * Aidan, Simon [Rejection INPUT](reject.glitch.me/input) // [CODE](https://glitch.com/edit/#!/reject)
+   * Aidan, Simon [Rejection INPUT](reject.glitch.me/input) // [CODE](https://glitch.com/edit/#!/reject) // [slides](https://docs.google.com/presentation/d/1ZluuUl8tvin7h-hOt8D4_r2IC_lWGnA3qXJv0v4d0e4/edit?usp=sharing)
    * Yang, Chelsea, The game: [Cheating](https://hellidea.com:9999/) - [Slides](https://docs.google.com/presentation/d/1A0oXJxLUwP2VfKLqoCXaubpCeYo9BqNLN48_JxHHsO8/edit?usp=sharing);
    * James, Kai, Nicolas [Democratic Drive](https://glitch.com/edit/#!/democratic-drive)
    * Ellen, Maria, Lin: [Word Ninja](https://word-ninja.glitch.me/)
