@@ -5,7 +5,7 @@
    * Yang, Chelsea, The game: [Cheating](https://hellidea.com:9999/) - How to play: [tiny.cc/cheatingHelp](http://tiny.cc/cheatingHelp);
    * James, Kai, Nicolas [Democratic Drive](https://glitch.com/edit/#!/democratic-drive)
    * Ellen, Maria, Lin: [Word Ninja](https://word-ninja.glitch.me/)
-   * Stephanie: [Live Facebook]()
+   * Stephanie: [Live Facebook](https://wp.nyu.edu/skyfullof_sp/final-livefbgame/?preview_id=386&preview_nonce=16f04423f8&post_format=standard&_thumbnail_id=-1&preview=true)
    * Andrew: [sprout-journal](http://sprout-journal.glitch.me), [repo](https://github.com/vndrewlee/mesh_journal)
    * Nick, Anthony [Greetings Github (Not Hosted)](https://github.com/epylinkn/greetings-booth)
 
