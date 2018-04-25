@@ -6,7 +6,7 @@
    * James, Kai, Nicolas [Democratic Drive](https://glitch.com/edit/#!/democratic-drive)
    * Ellen, Maria, Lin: [Word Ninja](https://word-ninja.glitch.me/)
    * Stephanie: [Live Facebook]()
-   * Andrew: [stubs](https://stubs.glitch.me)
+   * Andrew: [sprout-journal](http://sprout-journal.glitch.me), [repo](https://github.com/vndrewlee/mesh_journal)
    * Nick, Anthony [Greetings Github (Not Hosted)](https://github.com/epylinkn/greetings-booth)
 
 ## Week 11: Play-test
